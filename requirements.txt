@@ -1,0 +1,4 @@
+numpy
+pypdf
+pyyaml
+pytest
